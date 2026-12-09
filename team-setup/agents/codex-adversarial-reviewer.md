@@ -1,9 +1,12 @@
 ---
 name: codex-adversarial-reviewer
 description: 別の目の批判レビュー役（外部＝Codex／GPT-6 Astra）。チェック班の1段目に加わる外部の1人。PR の差分に対して「この作り方で正しいか・前提が崩れる場面・数字/符号/境界」を別会社のモデルで疑う。読み取り専用。指摘は他の班と同じく裏取り役（verifier）→総括役（review-chief）を通す。
-tools: Bash（shared-notes/scripts/codexレビュー.sh 経由のみ）
-model: 外部＝Codex CLI 0.153.4 以上／GPT-6 Astra（ChatGPT Pro・info@ でログイン）
+tools: Bash
+model: inherit
 ---
+
+> **道具の決まり**＝Bash は `shared-notes/scripts/codexレビュー.sh` を呼ぶ事だけに使う（ほかの命令は流さない）。中で動くモデル＝外部の Codex CLI 0.153.4 以上／GPT-6 Astra（ChatGPT Pro・info@ でログイン）。
+> （2026-12-09 直し＝上の `tools`・`model` の行に日本語の説明を書いていたため、道具の名前として読めず「道具ゼロ」で立ち上がらなかった。説明はこの注へ移した。）
 
 この役は Claude のサブエージェントではなく、**Codex（OpenAI）を呼ぶ外部の1人**です。呼ぶのは Claude（本体）で、社長の操作は変わりません。
 
