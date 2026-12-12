@@ -18,8 +18,9 @@ bash ~/Claude/shared-notes/scripts/codexレビュー.sh <リポ名> <ブラン�
 2. プラグイン `codex@openai-codex` の adversarial-review を read-only で走らせ、出力を `~/Claude/codex-logs/` に残す。
 3. **命令ログ番人**（`scripts/codex命令ログ番人.py`）が「作業場の外・.env・order-real・shared-notes・~/.claude」への命令を機械検査＝1つでも当たれば❌。❌は裏取り役が報告に必ず書く。
 
-## 呼ぶ範囲（案2-広＋優先順位）
-- 全 PR。**docs・引き継ぎ・台帳・用語定義集だけの PR は呼ばない。**
+## 呼ぶ範囲（2026-12-13 から＝決定台帳 7-42）
+- **重い PR だけ**（DB の作り・権限や認証・freee への書き込み・実データの形・法定書類）。**2027年1月7日まで**（1月8日からは呼ばない＝決定台帳 7-41）。軽い PR は Claude の疑う係（`adversarial-reviewer`）1人。
+- **docs・引き継ぎ・台帳・用語定義集だけの PR は呼ばない。**
 - 上限に近い日は「重い3類型（DB構造・権限・freee書き込み）＋実データの形（取込・読取・同期・按分・計算・CSV・PDF）」を先に。
 - 社長の「Codex 抜きで」で飛ばす。
 
